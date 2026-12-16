@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0b0c">
+<title>МАЛАЙСТУДИО — Идея. Production. Результат.</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+:root{--bg:#0b0b0c;--panel:#1a1a1d;--steel:#2f3136;--text:#e6e6e8;--muted:#a3a3a8;--white:#fff;--red:#ff3830;--line:rgba(255,255,255,.13);--max:1240px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}.wrap{width:min(var(--max),calc(100% - 64px));margin:auto}.topbar{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font:700 22px 'Space Grotesk',sans-serif;letter-spacing:.08em;color:#fff}.brand span{color:var(--red)}nav{display:flex;gap:30px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#c5c5c8}nav a:hover,.text-link:hover{color:var(--red)}.nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:var(--red);color:white;padding:14px 20px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--red);transition:.2s}.nav-cta:hover,.button:hover{background:#e52c25;transform:translateY(-2px)}.menu{display:none;background:none;border:0;color:white;font-size:24px}.hero{padding:76px 0 90px;display:grid;grid-template-columns:1.03fr .97fr;gap:48px;align-items:center;min-height:620px}.eyebrow{font:600 11px 'Space Grotesk';letter-spacing:.2em;text-transform:uppercase;color:var(--red);display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:28px;height:1px;background:var(--red)}h1,h2,h3,p{margin-top:0}h1{font:700 clamp(54px,7vw,100px)/.91 'Space Grotesk',sans-serif;letter-spacing:-.065em;margin:28px 0}.hero h1 span{display:block;color:var(--red)}.lead{font-size:17px;color:#c7c7ca;max-width:510px;line-height:1.7}.hero-actions{display:flex;align-items:center;gap:24px;margin-top:34px}.text-link{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}.hero-note{margin-top:56px;color:#85858b;font-size:11px;letter-spacing:.12em;text-transform:uppercase}.hero-visual{position:relative;min-height:490px;background:#171719;overflow:hidden;border:1px solid #343438}.hero-visual:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,56,48,.22),transparent 42%),linear-gradient(0deg,#080809 0%,transparent 55%);z-index:1}.visual-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent)}.camera{position:absolute;width:72%;height:43%;left:13%;top:26%;transform:rotate(-8deg);background:linear-gradient(145deg,#55565b,#191a1d 40%,#080809 75%);border:1px solid #77787d;box-shadow:28px 35px 70px #000;z-index:0}.camera:before{content:"";position:absolute;width:43%;height:58%;right:-26%;top:20%;border-radius:50%;background:radial-gradient(circle at 35% 35%,#555,#141518 45%,#050506 70%);border:8px solid #292a2e;box-shadow:0 0 35px #000}.camera:after{content:"";position:absolute;left:13%;top:-19%;width:30%;height:18%;background:#303136;border:1px solid #666}.light{position:absolute;width:190px;height:360px;right:4%;top:3%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.14),transparent);transform:rotate(24deg);filter:blur(15px)}.visual-label{position:absolute;z-index:2;bottom:24px;left:24px;right:24px;display:flex;justify-content:space-between;align-items:end}.visual-label strong{font:600 12px 'Space Grotesk';letter-spacing:.16em}.visual-label small{color:#aaa;font-size:10px;letter-spacing:.12em}.corner{position:absolute;width:24px;height:24px;border-color:var(--red);z-index:3}.tl{top:14px;left:14px;border-top:2px solid;border-left:2px solid}.tr{top:14px;right:14px;border-top:2px solid;border-right:2px solid}.bl{bottom:14px;left:14px;border-bottom:2px solid;border-left:2px solid}.br{bottom:14px;right:14px;border-bottom:2px solid;border-right:2px solid}
+section{padding:92px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}.section-head h2{font:600 clamp(34px,4vw,54px)/1 'Space Grotesk';letter-spacing:-.05em;margin:14px 0 0;color:#fff}.section-intro{max-width:390px;color:var(--muted);font-size:13px;margin:0}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.service{background:var(--panel);padding:28px;min-height:260px;position:relative;border:1px solid transparent;transition:.25s}.service:hover{border-color:var(--red);transform:translateY(-4px)}.number{font:600 12px 'Space Grotesk';color:var(--red);letter-spacing:.15em}.service h3{font:600 23px 'Space Grotesk';color:white;margin:38px 0 12px}.service p{font-size:13px;color:#aaa;margin:0;max-width:310px}.service .arrow{position:absolute;right:25px;top:24px;color:#777}.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line)}.stat{padding:30px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{font:700 clamp(36px,5vw,58px)/1 'Space Grotesk';color:var(--red);display:block;letter-spacing:-.06em}.stat span{display:block;color:#aaa;font-size:12px;margin-top:13px;max-width:150px}.portfolio{padding:0;border:1px solid #36363a;display:grid;grid-template-columns:1fr 1fr;min-height:390px;background:#151517;overflow:hidden}.portfolio-copy{padding:48px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.portfolio-copy h2{font:700 clamp(44px,6vw,76px)/.95 'Space Grotesk';letter-spacing:-.06em;color:#fff;margin:20px 0}.portfolio-copy p{color:#aaa;font-size:14px;max-width:360px}.portfolio-art{position:relative;min-height:330px;background:radial-gradient(ellipse at 60% 40%,#5a5a5e 0,#27282c 24%,#101012 65%)}.portfolio-art:before{content:"";position:absolute;width:65%;height:45%;left:15%;top:26%;background:linear-gradient(140deg,#77787c,#202125 48%,#070708);transform:skewY(-12deg);box-shadow:20px 35px 60px #000}.portfolio-art:after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 40%,rgba(255,56,48,.18),transparent 75%);mix-blend-mode:screen}.portfolio-art .tag{position:absolute;bottom:22px;right:24px;font:600 10px 'Space Grotesk';letter-spacing:.15em;color:#ddd;z-index:1}.process{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.step{background:var(--bg);padding:26px;min-height:145px}.step strong{font:600 12px 'Space Grotesk';color:var(--red);letter-spacing:.15em}.step h3{font:600 17px 'Space Grotesk';color:white;margin:18px 0 6px}.step p{font-size:12px;color:#999;margin:0}.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px}.contact-copy h2{font:600 clamp(38px,5vw,62px)/.98 'Space Grotesk';letter-spacing:-.055em;color:white;margin:18px 0}.contact-copy p{font-size:14px;color:#aaa;max-width:350px}.contact-details{margin-top:38px;display:grid;gap:14px;font-size:13px;color:#ddd}.contact-form{background:var(--panel);padding:32px;border:1px solid #343438}.field{margin-bottom:18px}.field label{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#aaa;margin-bottom:8px}.field input,.field textarea{width:100%;background:#101012;border:1px solid #414146;padding:14px;color:white;outline:none;border-radius:0}.field input:focus,.field textarea:focus{border-color:var(--red)}.field textarea{min-height:105px;resize:vertical}.upload{border:1px dashed #55565b;padding:18px;color:#aaa;font-size:12px;display:block;cursor:pointer}.upload input{display:none}.consent{display:flex;gap:10px;align-items:flex-start;font-size:11px;color:#aaa;margin:18px 0}.consent input{accent-color:var(--red);margin-top:2px}.consent a{text-decoration:underline;color:#ddd}.form-submit{width:100%;opacity:.45;cursor:not-allowed}.form-submit.enabled{opacity:1;cursor:pointer}.form-note{font-size:10px;color:#777;margin:12px 0 0}.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.about h2{font:600 clamp(36px,4vw,54px)/1 'Space Grotesk';letter-spacing:-.05em;color:white;margin:16px 0}.about p{font-size:14px;color:#aaa}.about-mark{min-height:250px;border:1px solid #35353a;background:linear-gradient(135deg,#171719,#0c0c0d);display:flex;align-items:center;justify-content:center;position:relative}.about-mark b{font:700 clamp(40px,7vw,88px) 'Space Grotesk';letter-spacing:-.08em;color:#eee}.about-mark b span{color:var(--red)}footer{border-top:1px solid var(--line);padding:26px 0;color:#777;font-size:10px;letter-spacing:.08em;text-transform:uppercase}footer .wrap{display:flex;justify-content:space-between;gap:20px}
+@media(max-width:850px){.wrap{width:min(100% - 40px,var(--max))}nav{display:none}.menu{display:block}.hero{grid-template-columns:1fr;padding:55px 0 65px;gap:32px}.hero-visual{min-height:360px}.services{grid-template-columns:1fr}.service{min-height:205px}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.portfolio{grid-template-columns:1fr}.portfolio-art{min-height:260px;order:-1}.process{grid-template-columns:repeat(2,1fr)}.contact-grid,.about{grid-template-columns:1fr;gap:32px}.section-head{display:block}.section-intro{margin-top:18px}}
+@media(max-width:520px){.wrap{width:calc(100% - 32px)}.topbar{height:68px}.brand{font-size:18px}.hero{min-height:auto}.hero h1{font-size:58px}.lead{font-size:15px}.hero-actions{align-items:flex-start;flex-direction:column}.hero-visual{min-height:290px}section{padding:66px 0}.stats{grid-template-columns:1fr 1fr}.stat{padding:20px 15px}.stat strong{font-size:38px}.portfolio-copy{padding:28px}.process{grid-template-columns:1fr}.step{min-height:115px}.contact-form{padding:22px}.visual-label{left:18px;right:18px}.visual-label small{display:none}footer .wrap{flex-direction:column}}
+
+.step p{min-height:38px}
+.contact-details a:hover{color:var(--red)}
+
+.hero-title-spaced{display:flex;flex-direction:column;gap:9px;line-height:1.16;margin:28px 0}
+.hero .hero-title-spaced span{display:block;margin:0;color:var(--text)}
+.hero .hero-title-spaced span:last-child{color:var(--red)}
+@media(max-width:520px){.hero-title-spaced{line-height:1.13;gap:7px}}
+
+.office-details{display:flex;flex-direction:column;align-items:flex-start;gap:7px}
+.office-label{color:var(--red);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.office-address{color:var(--text);text-decoration:none;line-height:1.55;max-width:390px}
+.office-address:hover{text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:4px}
+.office-geography{color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header class="wrap topbar">
+  <a class="brand" href="#top">МАЛАЙ<span>СТУДИО</span></a>
+  <nav aria-label="Основная навигация">
+    <a href="#services">Услуги</a><a href="#advantages">Почему мы</a><a href="#portfolio">Портфолио</a><a href="#process">Процесс</a><a href="#contacts">Контакты</a>
+  </nav>
+  <button class="menu" aria-label="Меню" onclick="document.querySelector('nav').classList.toggle('mobile-open')">☰</button>
+</header>
+<style>@media(max-width:850px){nav.mobile-open{display:flex;position:absolute;z-index:10;top:68px;left:0;right:0;background:#171719;padding:24px;flex-direction:column;gap:18px;border-bottom:1px solid #444}}</style>
+<main id="top">
+<div class="wrap hero" id="services">
+  <div>
+    <div class="eyebrow">ПРОДАКШН И AI-СТУДИЯ</div>
+    <h1 class="hero-title-spaced"><span>ИДЕЯ.</span><span>PRODUCTION.</span><span>РЕЗУЛЬТАТ.</span></h1>
+    <p class="lead">Создаём контент и организуем его производство для брендов, компаний и агентств — от идеи и сценария до съёмки, AI-визуализации и готового результата.</p>
+        <div class="hero-note">PRODUCTION · AI CONTENT · PRODUCTION PARTNER</div>
+  </div>
+  <div class="hero-visual" aria-label="Визуальная концепция съёмочного оборудования">
+    <div class="visual-grid"></div><div class="light"></div><div class="camera"></div>
+    <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <div class="visual-label"><strong>IDEA → PRODUCTION → RESULT</strong><small>PRODUCTION CULTURE / 001</small></div>
+  </div>
+</div>
+<section id="advantages"><div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">НАШИ ПРЕИМУЩЕСТВА</div><h2>Почему МАЛАЙСТУДИО</h2></div><p class="section-intro">Один ответственный за весь production. Собираем команду и управляем процессом, чтобы вы получили готовый результат без лишней координации.</p></div>
+  <div class="stats">
+    <div class="stat"><strong>10+</strong><span>лет опыта в production</span></div>
+    <div class="stat"><strong>60+</strong><span>специалистов в командах, с которыми работали</span></div>
+    <div class="stat"><strong>12–15%</strong><span>экономии на постпродакшне</span></div>
+    <div class="stat"><strong>1</strong><span>ответственный за проект от брифа до результата</span></div>
+  </div>
+</div></section>
+<section id="portfolio"><div class="wrap">
+  <div class="portfolio">
+    <div class="portfolio-copy"><div class="eyebrow">ИЗБРАННЫЕ РАБОТЫ</div><h2>ПОРТФОЛИО</h2><p>Рекламные съёмки, видео, визуальные решения и production-проекты. Подборка работ МАЛАЙСТУДИО появится здесь.</p><a class="text-link" href="#contacts">Запросить портфолио ↗</a></div>
+    <div class="portfolio-art"><i class="corner tl"></i><i class="corner br"></i><span class="tag">SELECTED WORKS / 2026</span></div>
+  </div>
+</div></section>
+<section id="process"><div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">ЭТАПЫ РАБОТЫ</div><h2>Как мы работаем</h2></div><p class="section-intro">Понятный процесс, в котором каждый этап организован и находится под контролем.</p></div>
+  <div class="process">
+    <div class="step"><strong>ЭТАП 01</strong><h3>Бриф</h3><p>Уточняем задачу, цели, аудиторию и ограничения.</p><div class="duration">Ориентир: 1–2 дня <b>?</b></div></div>
+    <div class="step"><strong>ЭТАП 02</strong><h3>Концепция</h3><p>Разрабатываем идею, формат, визуальный подход и сценарий.</p><div class="duration">Ориентир: 3–7 дней <b>?</b></div></div>
+    <div class="step"><strong>ЭТАП 03</strong><h3>Смета и план</h3><p>Рассчитываем стоимость, сроки и план производства.</p><div class="duration">Ориентир: 1–3 дня <b>?</b></div></div>
+    <div class="step"><strong>ЭТАП 04</strong><h3>Подготовка команды</h3><p>Подбираем специалистов, согласуем организационные детали.</p><div class="duration">Ориентир: 3–7 дней <b>?</b></div></div>
+    <div class="step"><strong>ЭТАП 05</strong><h3>Производство</h3><p>Проводим съёмку, создаём AI-контент или комбинируем подходы.</p><div class="duration">Ориентир: 1–5 дней <b>?</b></div></div>
+    <div class="step"><strong>ЭТАП 06</strong><h3>Постпродакшн и сдача</h3><p>Монтируем, обрабатываем и передаём готовые материалы.</p><div class="duration">Ориентир: 5–15 дней <b>?</b></div></div>
+  </div>
+</div></section>
+<section id="contacts"><div class="wrap contact-grid">
+  <div class="contact-copy"><div class="eyebrow">СВЯЗАТЬСЯ С НАМИ</div><h2>Есть задача?</h2><p>Расскажите, что нужно сделать. Мы разберём задачу, предложим формат производства и обсудим следующий шаг.</p>
+    <div class="contact-details">
+      <div class="office-details">
+        <span class="office-label">Офис:</span>
+        <a class="office-address" href="https://yandex.ru/maps/?source=exp-counterparty_entity&amp;text=109390,%20%D0%B3.%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0,%20%D1%83%D0%BB.%20%D0%9B%D1%8E%D0%B1%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F,%20%D0%B4.47,%20%D1%8D%D1%82./%D0%BF%D0%BE%D0%BC./%D0%BA%D0%BE%D0%BC%D0%BD.i/vii/i" target="_blank" rel="noopener noreferrer">109390, г. Москва, ул. Люблинская, д. 47, эт./пом./комн. I/VII/I</a>
+        <span class="office-geography">География работы: Россия</span>
+      </div>
+      <a href="tel:+79154142727">☎ &nbsp;+7 915 414-27-27</a>
+      <a href="mailto:mintmaple@yandex.ru">✉ &nbsp;mintmaple@yandex.ru <small style="color:#777">(указана в исходных материалах, требует подтверждения)</small></a>
+      <span>✈ &nbsp;Telegram: @?</span>
+    </div>
+  </div>
+  <form class="contact-form" id="leadForm">
+    <div class="field"><label for="fullname">ФИО *</label><input id="fullname" name="fullname" autocomplete="name" required placeholder="Имя и фамилия"></div>
+    <div class="field"><label for="phone">Номер телефона *</label><input id="phone" name="phone" autocomplete="tel" required placeholder="+7 (___) ___-__-__"></div>
+    <div class="field"><label for="comment">Комментарий</label><textarea id="comment" name="comment" placeholder="Кратко расскажите о проекте"></textarea></div>
+    <div class="field"><label class="upload">＋ Прикрепить файлы (до 5 файлов, до 45 МБ каждый)<input id="files" type="file" multiple accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.mp4,.zip"></label><div id="fileList" style="font-size:11px;color:#999;margin-top:8px"></div></div>
+    <label class="consent"><input type="checkbox" id="consent" required><span>Нажимая на кнопку, вы даёте согласие на обработку персональных данных и соглашаетесь с <a href="privacy.html" target="_blank" rel="noopener">Политикой конфиденциальности</a>.</span></label>
+    <button class="button form-submit" id="submitBtn" type="submit" disabled>Отправить заявку →</button>
+    <p class="form-note">Форма демонстрационная. Отправка заявок и файлов в Telegram будет подключена после настройки серверной части.</p>
+    <div id="formMessage" role="status" style="font-size:12px;color:#ff8a84;margin-top:12px"></div>
+  </form>
+</div></section>
+<section id="about"><div class="wrap about">
+  <div><div class="eyebrow">О СТУДИИ</div><h2>Собираем людей, технологии и production вокруг задачи бизнеса.</h2><p>МАЛАЙСТУДИО — продюсерская студия, которая соединяет классический production и современные AI-инструменты. За каждым проектом стоит система: задача, команда, бюджет, сроки и ответственность за результат.</p></div>
+  <div class="about-mark"><b>МАЛАЙ<span>СТУДИО</span><i class="corner tl"></i><i class="corner br"></i></b></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© МАЛАЙСТУДИО · PRODUCTION & AI STUDIO</span><span>ИДЕЯ. PRODUCTION. РЕЗУЛЬТАТ.</span><a href="privacy.html">Политика конфиденциальности</a></div></footer>
+<script>
+const consent=document.getElementById('consent'), submit=document.getElementById('submitBtn'), files=document.getElementById('files'), fileList=document.getElementById('fileList'), form=document.getElementById('leadForm'), msg=document.getElementById('formMessage');
+consent.addEventListener('change',()=>{submit.disabled=!consent.checked;submit.classList.toggle('enabled',consent.checked)});
+files.addEventListener('change',()=>{const chosen=[...files.files];if(chosen.length>5||chosen.some(f=>f.size>45*1024*1024)||chosen.reduce((s,f)=>s+f.size,0)>80*1024*1024){files.value='';fileList.textContent='Проверьте ограничения: не более 5 файлов, 45 МБ на файл и 80 МБ суммарно.';return;}fileList.textContent=chosen.map(f=>f.name+' ('+(f.size/1024/1024).toFixed(1)+' МБ)').join(' · ')});
+form.addEventListener('submit',e=>{e.preventDefault();if(!consent.checked)return;msg.textContent='Это демонстрация формы. Для реальной отправки необходимо подключить сервер и Telegram-бота.'});
+</script>
+</body></html>
